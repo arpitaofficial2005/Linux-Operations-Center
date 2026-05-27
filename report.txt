@@ -1,0 +1,9 @@
+===System reports===
+Wed May 27 03:17:56 PM IST 2026
+
+CPU
+
+RAM
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.1Gi       202Mi        42Mi       2.8Gi       2.7Gi
+Swap:          3.8Gi          0B       3.8Gi
